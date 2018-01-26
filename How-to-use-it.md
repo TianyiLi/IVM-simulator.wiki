@@ -4,11 +4,19 @@
 npm install # or yarn
 ```
 
+# Install
+
+```bash
+npm install -g  https://github.com/TianyiLi/IVM-simulator.git
+```
+
 # Run stomp broker and live-server
 
 ```bash
 # Path required an absolute path to your UI folder.
 node index.js --dist [path]
+# or install to global
+sample-server
 ```
 
 > about [live-server](https://github.com/tapio/live-server)
@@ -41,6 +49,8 @@ And here is what they do
 
 ```bash
 node smc.js
+# or install to global
+smc-service
 ```
 
 It will start a server on port 8080. You can access some relative message on `:8080/stat` or `:8080/sess`

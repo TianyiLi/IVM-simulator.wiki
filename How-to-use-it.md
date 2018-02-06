@@ -33,6 +33,8 @@ demo-simulator, media, prod_img, demo, app
 
 And here is what they do
 
+# URL Service
+
 |url|description|
 |:---|:---:|
 |/demo-simulator|Simulator console where can allow you to simulate the vending machine action|
